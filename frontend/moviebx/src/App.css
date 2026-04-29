@@ -1,0 +1,22 @@
+.app {
+    /* background-color: rgba(0, 0, 0, 0.911); */
+    width: 100%;
+    min-height: 100%;
+    position: relative;
+}
+
+.app::-webkit-scrollbar{
+    display: none;
+}
+
+.cont {
+    display: flex;
+    width: auto;
+}
+
+.container {
+    padding: 20px;
+    width: 100%;
+    flex: 1;
+    min-width: 0;
+}

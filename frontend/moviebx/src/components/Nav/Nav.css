@@ -1,0 +1,19 @@
+aside {
+    height: 100%;
+    padding: 160px 8px 8px 8px;
+    background-color: #101010;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    border-right: 3px solid #0b0b0b;
+    width: 80px;
+    min-width: 80px;
+    align-items: center;
+}
+
+a {
+  text-decoration: none;  /* removes underline */
+  cursor: pointer;        /* ensures pointer on all links */
+  color: inherit;         /* lets color flow into Cat */
+  display: block;         /* makes the whole area clickable */
+}

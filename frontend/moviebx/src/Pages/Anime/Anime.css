@@ -1,0 +1,8 @@
+.popular-list::-webkit-scrollbar{
+    display: none;
+}
+
+.popular:hover {
+    transform: translateY(-10px);
+    cursor: pointer;
+}

@@ -1,0 +1,19 @@
+.cat {
+    background-color: rgb(237, 14, 14);
+    backdrop-filter: blur(20px);
+    border-radius: 20px;
+    height: 40px;
+    width: auto;
+    padding: 8px 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: .2s ease-in-out;
+    color: bisque;
+}
+
+.cat:hover {
+    background-color: black;
+    transform: scale(.9);
+}
